@@ -1,0 +1,12 @@
+[00:00:01.803] Server  LOG      ✓ Ready in 1599ms
+[00:00:06.939] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:14.176] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:14.286] Browser WARN    Image with src "/hero-desktop.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:20.344] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:25.884] Server  LOG      ✓ Compiled in 45ms
+[00:13:00.859] Server  LOG      ✓ Compiled in 86ms
+[00:13:01.742] Browser ERROR   uncaughtError: ReferenceError: clsx is not defined
+[00:13:21.669] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:13:21.694] Server  LOG      ✓ Compiled in 96ms
+[00:13:22.040] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

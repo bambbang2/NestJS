@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/chuchu/workspace/NextJS/app/dashboard/layout.tsx"],"sourcesContent":["import '@/app/ui/global.css';\nimport { inter } from '@/app/ui/fonts';\n\nexport default function RootLayout({\n   children,\n}: {\n    children: React.ReactNode;\n}) {\n    return (\n        <html lang=\"en\">\n        <body className={`${inter.className} antialiased`}>{children}</body>\n        </html>\n    );\n}"],"names":[],"mappings":";;;;;AACA;AAAA;;;;AAEe,SAAS,WAAW,EAChC,QAAQ,EAGV;IACG,qBACI,8WAAC;QAAK,MAAK;kBACX,cAAA,8WAAC;YAAK,WAAW,GAAG,sLAAK,CAAC,SAAS,CAAC,YAAY,CAAC;sBAAG;;;;;;;;;;;AAG5D"}}]
+}
